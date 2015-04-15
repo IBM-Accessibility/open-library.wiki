@@ -1,3 +1,3 @@
 * Home
-*   Interactions
-*   CSS Blips
+** Interactions
+** CSS Blips
